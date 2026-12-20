@@ -1,0 +1,12 @@
+# INT (내부 데이터 서버)
+network:
+  version: 2
+  ethernets:
+    enp0s1:
+      dhcp4: false
+      addresses: [10.10.20.30/24]
+      routes:
+        - to: 192.168.100.0/24
+          via: 10.10.20.1
+        - to: 10.10.10.0/24
+          via: 10.10.20.1

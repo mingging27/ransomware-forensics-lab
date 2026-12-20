@@ -1,0 +1,6 @@
+# 실습 증거 원본(pcap, 로그)과 받은 파일은 올리지 않아요
+*.pcap
+*.pcapng
+*.tgz
+lab_evidence/
+.DS_Store

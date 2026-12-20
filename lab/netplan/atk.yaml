@@ -1,0 +1,10 @@
+# ATK (공격자) — /etc/netplan/01-lab.yaml
+network:
+  version: 2
+  ethernets:
+    enp0s1:
+      dhcp4: false
+      addresses: [192.168.100.10/24]
+      routes:
+        - to: 10.10.0.0/16
+          via: 192.168.100.1

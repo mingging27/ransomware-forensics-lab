@@ -1,0 +1,7 @@
+# FW (방화벽·라우터) — NIC 1개에 세 대역의 주소를 모두 둔다
+network:
+  version: 2
+  ethernets:
+    enp0s1:
+      dhcp4: false
+      addresses: [192.168.100.1/24, 10.10.10.1/24, 10.10.20.1/24]
